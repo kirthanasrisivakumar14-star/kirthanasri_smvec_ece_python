@@ -1,0 +1,168 @@
+1.
+a = int(input("Enter the number"))
+b = float(input("Enter the number"))
+print(a+b)
+
+o/p: 
+Enter the number10
+Enter the number20
+30.0
+
+2
+a = int(input("Enter a:"))
+b = int(input("Enter b:"))
+a,b=b,a
+print("a=" , a)
+print("b=" , b)
+
+o/p:
+Enter a:10
+Enter b:12
+a= 12
+b= 10
+
+3.
+a = 10
+b = 15.23
+c = "Kirthi"
+
+print(type(a))
+print(type(b))
+print(type(c))
+
+o/p:
+<class 'int'>
+<class 'float'>
+<class 'str'>
+
+4.
+a = int(input("Enter a number: "))
+temp = a
+sum = 0
+power = len(str(a))
+
+while a > 0:
+    digit = a % 10
+    sum = sum + digit ** power
+    a = a // 10
+  
+if temp == sum:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong Number")
+  
+o/p:
+Enter a number: 153
+Armstrong Number
+
+5.
+ = int(input("Enter a number: "))
+b = int(input("Enter a number: "))
+
+x = abs(a)
+y = abs (b)
+
+while b != 0:
+    a, b = b, a % b
+
+gcd = x 
+
+if a == 0 or b == 0
+lcm == 0
+else:
+    lcm = abs (a*b) // gcd
+
+print(gcd)
+print(lcm)
+
+o/p:
+6
+36
+
+6.
+a=int(input("Enter the number:"))
+max=0
+min=9
+if a==0:
+    max=0
+    min=0
+while a>0:
+    digit=a%10
+
+    if digit>max:
+        max=digit
+    if digit<min:
+        min=digit
+
+    a//=10
+
+print("Max=",max)
+print("Min=",min)
+
+o/p:
+Enter the number:238945
+Max= 9
+Min= 2
+
+7.
+a=int(input("Enter the number:"))
+frequency = [0]*10
+if a == 0:
+    frequency[0]=1
+while a>0:
+    digit=a%10
+    frequency[digit]+=1
+    a//=10
+
+for digit in range(10):
+    if frequency[digit]>0:
+        print(digit,":",frequency[digit])
+
+o/p:
+Enter the number:12236658
+1 : 1
+2 : 2
+3 : 1
+5 : 1
+6 : 2
+8 : 1
+
+8.
+a=int(input("Enter the number:"))
+b=int(input("Enter the number:"))
+a,b=b,a
+print("a=",a)
+print("b=",b)
+
+o/p:
+Enter the number:1268
+Enter the number:142
+a= 142
+b= 1268
+
+9.
+a=[1,2,3,4,5,6,7,8]
+i=0
+while i < len(a)-1:
+    a[i],a[i+1]=a[i+1],a[i]
+    i+=2
+print("Swapped list:",a)
+
+o/p:
+Swapped list: [2, 1, 4, 3, 6, 5, 8, 7]
+
+10.
+a=5
+b=10.05
+c="Hello"
+d=[1,2,3]
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+
+o/p:
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'list'>
